@@ -1,0 +1,356 @@
+Customer_ID,Age,Gender,City,Lead_Source,Health_Goal,Monthly_Income_INR,Website_Visits,Emails_Opened,Free_Trial_Taken,Sales_Call_Made,Subscription_Taken,Plan_Type,Monthly_Revenue_INR,Customer_Satisfaction
+CUST0001,46,Male,Kolkata,Referral,Muscle Gain,68231,6.0,8.0,Yes,No,No,,0,1
+CUST0002,32,Male,Mumbai,Instagram,Immunity Boost,49301,15.0,6.0,No,Yes,Yes,Premium,1838,4
+CUST0003,25,Male,Delhi,Referral,Weight Loss,111652,16.0,7.0,No,Yes,Yes,Basic,558,5
+CUST0004,38,Female,Delhi,Organic Search,General Wellness,140787,17.0,9.0,Yes,No,Yes,Standard,990,4
+CUST0005,36,Male,Bangalore,Referral,Muscle Gain,146823,8.0,8.0,No,Yes,No,,0,3
+CUST0006,40,Female,Pune,Google Ad,Stress Relief,82711,8.0,5.0,No,Yes,No,,0,1
+CUST0007,28,Male,Mumbai,Google Ad,Muscle Gain,61323,,3.0,No,No,No,,0,3
+CUST0008,28,Male,Chennai,Instagram,Stress Relief,38752,2.0,0.0,Yes,No,Yes,Premium,2484,3
+CUST0009,41,Male,Mumbai,Facebook,Muscle Gain,117912,15.0,7.0,Yes,No,Yes,Standard,918,4
+CUST0010,53,Male,Pune,Instagram,Immunity Boost,102205,18.0,6.0,Yes,Yes,Yes,Basic,721,4
+CUST0011,41,Female,Mumbai,Instagram,Immunity Boost,118452,3.0,1.0,No,Yes,Yes,Standard,9999,3
+CUST0012,20,Female,Mumbai,Google Ad,Immunity Boost,33395,17.0,7.0,No,No,No,,0,4
+CUST0013,39,Female,Hyderabad,Facebook,Weight Loss,105957,4.0,4.0,Yes,No,Yes,Standard,1122,4
+CUST0014,19,Female,Ahmedabad,Facebook,Stress Relief,141237,4.0,6.0,Yes,No,Yes,Premium,2022,5
+CUST0015,41,Male,Pune,Instagram,Immunity Boost,76273,14.0,3.0,No,No,No,,0,4
+CUST0016,47,Female,Bangalore,Google Ad,Weight Loss,147431,9.0,4.0,No,No,No,,0,2
+CUST0017,55,Male,Kolkata,Google Ad,Stress Relief,111878,9.0,7.0,No,Yes,Yes,Basic,696,4
+CUST0018,19,Female,Mumbai,Referral,Muscle Gain,24895,18.0,0.0,No,Yes,No,,0,2
+CUST0019,38,Male,Ahmedabad,Referral,Weight Loss,139968,10.0,0.0,Yes,No,No,,0,3
+CUST0020,50,Male,Bangalore,Google Ad,General Wellness,135700,4.0,3.0,No,Yes,Yes,Premium,1693,5
+CUST0021,99,Male,Chennai,Referral,Weight Loss,96559,12.0,2.0,No,Yes,No,,0,4
+CUST0022,39,Male,Pune,Google Ad,Weight Loss,30699,,9.0,Yes,No,No,,0,4
+CUST0023,42,Male,Hyderabad,YouTube,Stress Relief,85061,2.0,1.0,No,No,No,,0,4
+CUST0024,44,Male,Bangalore,Google Ad,Muscle Gain,29715,,2.0,No,Yes,Yes,Standard,921,5
+CUST0025,45,Other,Bangalore,Google Ad,General Wellness,39169,16.0,0.0,Yes,Yes,No,,0,3
+CUST0026,33,Male,Pune,Google Ad,Immunity Boost,145436,2.0,0.0,No,Yes,Yes,Premium,1945,4
+CUST0027,32,Male,Mumbai,Referral,Immunity Boost,138413,11.0,5.0,No,No,Yes,Basic,765,3
+CUST0028,20,Female,Ahmedabad,Facebook,Weight Loss,36163,10.0,4.0,No,No,Yes,Premium,2202,3
+CUST0029,54,Female,Hyderabad,Google Ad,Stress Relief,139264,15.0,7.0,Yes,Yes,No,,0,3
+CUST0030,24,Male,Mumbai,Referral,Stress Relief,25782,17.0,1.0,Yes,Yes,Yes,Premium,2461,4
+CUST0031,38,Male,Chennai,Facebook,Immunity Boost,108177,55.0,3.0,No,No,No,,0,2
+CUST0032,26,Female,Bangalore,Google Ad,General Wellness,149772,18.0,7.0,Yes,Yes,No,,0,4
+CUST0033,35,Male,Hyderabad,Google Ad,Muscle Gain,144481,9.0,5.0,No,No,No,,0,4
+CUST0034,21,Female,Chennai,YouTube,General Wellness,104328,8.0,0.0,No,No,No,,0,3
+CUST0035,42,Female,Mumbai,Google Ad,Muscle Gain,135028,14.0,3.0,Yes,Yes,Yes,Premium,2253,3
+CUST0036,31,Male,Bangalore,Google Ad,Immunity Boost,55585,18.0,0.0,No,No,No,,0,4
+CUST0037,26,Male,Kolkata,Organic Search,Muscle Gain,50682,12.0,1.0,No,Yes,No,,0,3
+CUST0038,43,Female,Delhi,Instagram,Stress Relief,67864,19.0,4.0,Yes,Yes,Yes,Premium,1700,3
+CUST0039,19,Female,Bangalore,Instagram,Weight Loss,149992,14.0,7.0,No,No,No,,0,4
+CUST0040,37,Female,Delhi,Google Ad,Weight Loss,104416,17.0,7.0,No,Yes,No,,0,2
+CUST0041,45,Female,Bangalore,YouTube,Immunity Boost,75114,3.0,2.0,No,No,No,,0,3
+CUST0042,24,Female,Bangalore,Instagram,Stress Relief,147810,,3.0,No,No,Yes,Standard,1119,4
+CUST0043,25,Female,Bangalore,Instagram,General Wellness,58067,17.0,9.0,No,Yes,Yes,Basic,668,4
+CUST0044,52,Female,Mumbai,Instagram,Stress Relief,62685,,5.0,No,Yes,Yes,Premium,1820,4
+CUST0045,31,Female,Hyderabad,Instagram,Weight Loss,142262,9.0,9.0,No,Yes,Yes,Premium,2367,5
+CUST0046,34,Female,Mumbai,Instagram,Weight Loss,38073,15.0,2.0,No,Yes,Yes,Basic,652,5
+CUST0047,53,Female,Mumbai,Google Ad,Stress Relief,56035,18.0,1.0,No,Yes,Yes,Premium,1815,4
+CUST0048,21,Female,Mumbai,Referral,Stress Relief,84977,13.0,5.0,Yes,Yes,Yes,Premium,1917,5
+CUST0049,19,Female,Mumbai,Instagram,Weight Loss,122710,8.0,4.0,No,Yes,No,,0,1
+CUST0050,23,Male,Bangalore,Google Ad,General Wellness,110373,14.0,9.0,Yes,No,Yes,Standard,1105,5
+CUST0051,21,Female,Hyderabad,Instagram,Immunity Boost,103362,8.0,4.0,Yes,No,Yes,Premium,1801,3
+CUST0052,46,Female,Chennai,Google Ad,Immunity Boost,110517,14.0,9.0,Yes,No,Yes,Premium,1629,3
+CUST0053,35,Female,Mumbai,Google Ad,Stress Relief,85450,7.0,4.0,No,Yes,Yes,Basic,714,3
+CUST0054,43,Female,Pune,Facebook,Immunity Boost,30382,12.0,9.0,No,Yes,No,,0,4
+CUST0055,51,Female,Chennai,Instagram,Weight Loss,24437,11.0,4.0,No,No,No,,0,4
+CUST0056,27,Male,Delhi,Google Ad,Weight Loss,90971,11.0,2.0,No,Yes,No,,0,2
+CUST0057,53,Male,Kolkata,Instagram,Stress Relief,84612,,6.0,No,Yes,Yes,Premium,2461,5
+CUST0058,31,Male,Ahmedabad,YouTube,Stress Relief,110355,18.0,5.0,No,No,No,,0,4
+CUST0059,48,Male,Mumbai,Facebook,Stress Relief,81929,2.0,3.0,No,No,Yes,Standard,1245,5
+CUST0060,32,Male,Delhi,Referral,General Wellness,122411,15.0,1.0,Yes,No,Yes,Premium,2423,5
+CUST0061,25,Female,Kolkata,Instagram,Immunity Boost,117518,18.0,8.0,Yes,Yes,No,,0,4
+CUST0062,31,Male,Chennai,YouTube,Stress Relief,118864,15.0,0.0,No,No,No,,0,4
+CUST0063,40,Female,Mumbai,Instagram,Muscle Gain,32329,19.0,3.0,No,No,No,,0,1
+CUST0064,38,Male,Chennai,Instagram,Muscle Gain,145605,12.0,0.0,Yes,No,No,,0,1
+CUST0065,33,Female,Pune,Google Ad,Weight Loss,45169,13.0,5.0,Yes,No,No,,0,3
+CUST0066,35,Male,Chennai,Instagram,Immunity Boost,107468,11.0,3.0,No,No,No,,0,2
+CUST0067,41,Male,Chennai,Organic Search,Stress Relief,54594,5.0,4.0,Yes,No,Yes,Basic,790,4
+CUST0068,43,Female,Pune,Facebook,Muscle Gain,96957,1.0,4.0,No,Yes,Yes,Standard,1106,5
+CUST0069,42,Female,Mumbai,Instagram,Immunity Boost,80631,3.0,,No,No,No,,0,2
+CUST0070,46,Male,Delhi,Referral,Weight Loss,65033,19.0,0.0,Yes,No,Yes,Premium,2352,4
+CUST0071,32,Female,Hyderabad,Organic Search,General Wellness,83133,7.0,1.0,Yes,No,Yes,Basic,654,5
+CUST0072,18,Male,Kolkata,YouTube,Immunity Boost,93165,12.0,5.0,No,Yes,No,,0,3
+CUST0073,42,Male,Delhi,Referral,Immunity Boost,93861,15.0,4.0,No,Yes,No,,0,4
+CUST0074,24,Other,Bangalore,YouTube,General Wellness,72290,5.0,6.0,No,No,No,,0,3
+CUST0075,26,Female,Hyderabad,Organic Search,Immunity Boost,114031,15.0,2.0,No,No,No,,0,4
+CUST0076,41,Male,Bangalore,Facebook,Weight Loss,51750,8.0,2.0,Yes,No,Yes,Standard,1006,5
+CUST0077,18,Female,Hyderabad,Instagram,Weight Loss,115155,10.0,9.0,No,No,No,,0,3
+CUST0078,25,Female,Pune,Google Ad,General Wellness,60461,16.0,1.0,No,No,No,,0,3
+CUST0079,41,Female,Hyderabad,Facebook,Stress Relief,93800,,2.0,No,No,No,,0,4
+CUST0080,28,Male,Bangalore,Instagram,Muscle Gain,98222,1.0,9.0,Yes,No,Yes,Standard,1195,4
+CUST0081,34,Male,Bangalore,Facebook,Stress Relief,132020,12.0,0.0,No,No,No,,0,3
+CUST0082,25,Female,Bangalore,Instagram,Immunity Boost,44226,5.0,,No,No,No,,0,3
+CUST0083,52,Female,Delhi,Instagram,Muscle Gain,26721,3.0,4.0,Yes,Yes,Yes,Premium,2169,3
+CUST0084,52,Female,Delhi,Google Ad,General Wellness,76154,1.0,6.0,Yes,Yes,No,,0,1
+CUST0085,50,Male,Bangalore,Instagram,General Wellness,40609,4.0,3.0,No,No,No,,0,2
+CUST0086,22,Female,Mumbai,Organic Search,Muscle Gain,72130,8.0,2.0,Yes,Yes,Yes,Standard,1137,4
+CUST0087,45,Female,Delhi,Facebook,Weight Loss,92909,3.0,0.0,Yes,Yes,No,,0,1
+CUST0088,24,Male,Bangalore,Facebook,Muscle Gain,124211,10.0,7.0,Yes,Yes,Yes,Standard,1125,5
+CUST0089,26,Male,Bangalore,Referral,Immunity Boost,75249,2.0,2.0,No,Yes,Yes,Premium,1717,5
+CUST0090,25,Female,Delhi,Instagram,Weight Loss,68895,11.0,1.0,No,Yes,Yes,Premium,1983,5
+CUST0091,29,Female,Chennai,Google Ad,General Wellness,114473,10.0,3.0,No,Yes,Yes,Premium,1672,3
+CUST0092,51,Male,Hyderabad,Referral,Muscle Gain,25656,14.0,2.0,Yes,No,No,,0,2
+CUST0093,50,Male,Mumbai,Google Ad,Stress Relief,144865,7.0,0.0,No,No,No,,0,2
+CUST0094,40,Male,Pune,Instagram,Stress Relief,94520,2.0,2.0,No,Yes,Yes,Premium,1585,5
+CUST0095,41,Male,Bangalore,Google Ad,Immunity Boost,83740,9.0,1.0,No,Yes,Yes,Standard,1162,4
+CUST0096,54,Female,Chennai,Google Ad,Stress Relief,84309,16.0,7.0,No,No,No,,0,3
+CUST0097,52,Female,Bangalore,Organic Search,Muscle Gain,49984,13.0,5.0,Yes,Yes,No,,0,3
+CUST0098,39,Male,Ahmedabad,YouTube,Muscle Gain,138947,9.0,8.0,No,No,No,,0,1
+CUST0099,44,Female,Chennai,Google Ad,Stress Relief,93822,4.0,7.0,Yes,No,No,,0,2
+CUST0100,52,Female,Hyderabad,Referral,Muscle Gain,25901,10.0,9.0,No,No,No,,0,3
+CUST0101,18,Female,Chennai,Facebook,Immunity Boost,51552,12.0,2.0,Yes,Yes,Yes,Premium,2147,3
+CUST0102,52,Female,Mumbai,Instagram,Weight Loss,111245,17.0,4.0,Yes,No,No,,0,3
+CUST0103,54,Male,Mumbai,YouTube,Immunity Boost,51055,14.0,,Yes,Yes,No,,0,2
+CUST0104,31,Male,Hyderabad,YouTube,Immunity Boost,57685,,4.0,No,No,No,,0,3
+CUST0105,20,Female,Bangalore,Google Ad,Muscle Gain,93965,2.0,7.0,Yes,No,Yes,Premium,1842,3
+CUST0106,18,Female,Chennai,Google Ad,Weight Loss,34716,11.0,4.0,No,Yes,No,,0,2
+CUST0107,22,Male,Mumbai,Instagram,Muscle Gain,134099,16.0,0.0,Yes,Yes,Yes,Basic,619,4
+CUST0108,43,Female,Bangalore,Google Ad,General Wellness,31138,19.0,4.0,Yes,Yes,Yes,Premium,1816,3
+CUST0109,31,Female,Delhi,Instagram,Muscle Gain,55298,6.0,3.0,No,No,No,,0,1
+CUST0110,44,Male,Bangalore,YouTube,Muscle Gain,71112,19.0,5.0,Yes,Yes,No,,0,3
+CUST0111,26,Female,Hyderabad,Instagram,Muscle Gain,43429,5.0,2.0,Yes,No,No,,0,2
+CUST0112,32,Other,Bangalore,Google Ad,Weight Loss,70200,4.0,,No,Yes,Yes,Basic,600,5
+CUST0113,32,Other,Bangalore,YouTube,Muscle Gain,91308,15.0,1.0,Yes,No,No,,0,4
+CUST0114,43,Male,Bangalore,Facebook,Weight Loss,68244,4.0,5.0,Yes,No,Yes,Basic,511,3
+CUST0115,30,Female,Delhi,Instagram,Stress Relief,137217,10.0,5.0,Yes,No,No,,0,1
+CUST0116,49,Female,Chennai,Instagram,General Wellness,134055,3.0,4.0,No,No,No,,0,3
+CUST0117,49,Female,Mumbai,Instagram,Weight Loss,121268,5.0,5.0,No,Yes,Yes,Basic,624,4
+CUST0118,21,Other,Bangalore,Referral,Stress Relief,125441,6.0,6.0,No,Yes,No,,0,4
+CUST0119,47,Female,Bangalore,Instagram,Weight Loss,37347,8.0,4.0,No,No,No,,0,4
+CUST0120,54,Female,Hyderabad,Google Ad,Weight Loss,36920,7.0,0.0,Yes,Yes,Yes,Standard,1211,4
+CUST0121,40,Female,Bangalore,Organic Search,General Wellness,51822,10.0,7.0,Yes,Yes,No,,0,2
+CUST0122,32,Female,Pune,Instagram,Immunity Boost,66659,6.0,3.0,No,Yes,No,,0,1
+CUST0123,46,Male,Kolkata,YouTube,Immunity Boost,60108,14.0,8.0,Yes,Yes,No,,0,3
+CUST0124,53,Male,Delhi,Organic Search,Weight Loss,148955,4.0,9.0,Yes,Yes,Yes,Basic,732,4
+CUST0125,30,Male,Delhi,Instagram,Muscle Gain,109099,13.0,5.0,Yes,No,Yes,Standard,1221,3
+CUST0126,49,Female,Bangalore,YouTube,Stress Relief,27967,17.0,0.0,Yes,Yes,Yes,Premium,1698,3
+CUST0127,24,Male,Delhi,Google Ad,Muscle Gain,130719,7.0,2.0,No,No,Yes,Premium,2212,4
+CUST0128,39,Female,Hyderabad,YouTube,Muscle Gain,31871,4.0,2.0,Yes,Yes,No,,0,4
+CUST0129,45,Male,Kolkata,Referral,Weight Loss,114299,14.0,9.0,No,No,No,,0,1
+CUST0130,19,Female,Mumbai,Referral,Weight Loss,97452,3.0,3.0,Yes,Yes,No,,0,1
+CUST0131,23,Female,Mumbai,Google Ad,Weight Loss,94270,5.0,5.0,No,No,No,,0,2
+CUST0132,45,Female,Delhi,YouTube,Weight Loss,53613,16.0,6.0,Yes,No,Yes,Standard,1152,3
+CUST0133,45,Male,Chennai,Facebook,Immunity Boost,48179,4.0,9.0,Yes,Yes,No,,0,3
+CUST0134,37,Female,Bangalore,Google Ad,Weight Loss,140465,2.0,3.0,No,No,No,,0,1
+CUST0135,47,Female,Mumbai,YouTube,Immunity Boost,72188,,5.0,No,No,Yes,Standard,1023,3
+CUST0136,28,Male,Kolkata,Instagram,Immunity Boost,75099,19.0,,Yes,No,No,,0,1
+CUST0137,45,Female,Chennai,Instagram,Weight Loss,55262,19.0,7.0,Yes,No,Yes,Basic,501,5
+CUST0138,42,Female,Mumbai,Instagram,General Wellness,98213,17.0,6.0,Yes,Yes,No,,0,4
+CUST0139,50,Male,Hyderabad,Google Ad,Stress Relief,137407,14.0,8.0,Yes,No,No,,0,2
+CUST0140,18,Female,Chennai,Instagram,Muscle Gain,38268,19.0,2.0,Yes,Yes,Yes,Basic,716,5
+CUST0141,44,Male,Delhi,YouTube,Immunity Boost,97866,13.0,1.0,No,Yes,No,,0,4
+CUST0142,30,Male,Mumbai,Instagram,Stress Relief,106269,12.0,0.0,Yes,No,Yes,Basic,589,4
+CUST0143,20,Male,Mumbai,Referral,General Wellness,80545,6.0,2.0,Yes,Yes,Yes,Premium,2029,4
+CUST0144,23,Male,Mumbai,Instagram,Muscle Gain,123483,4.0,4.0,No,No,No,,0,3
+CUST0145,25,Male,Pune,YouTube,Muscle Gain,112822,19.0,1.0,No,No,No,,0,4
+CUST0146,44,Female,Kolkata,Organic Search,Immunity Boost,92146,16.0,2.0,No,No,Yes,Standard,924,4
+CUST0147,26,Female,Mumbai,Google Ad,Weight Loss,91966,13.0,3.0,Yes,No,No,,0,1
+CUST0148,54,Female,Delhi,YouTube,General Wellness,59922,4.0,6.0,Yes,Yes,No,,0,1
+CUST0149,50,Female,Mumbai,Instagram,Immunity Boost,99364,17.0,2.0,No,Yes,Yes,Premium,1754,3
+CUST0150,41,Female,Mumbai,Facebook,General Wellness,62913,1.0,8.0,Yes,Yes,Yes,Basic,732,5
+CUST0151,32,Female,Pune,Instagram,Weight Loss,117033,18.0,7.0,Yes,Yes,No,,0,2
+CUST0152,49,Male,Delhi,YouTube,Weight Loss,124792,17.0,3.0,No,Yes,No,,0,3
+CUST0153,49,Male,Delhi,Instagram,Immunity Boost,139425,15.0,0.0,No,Yes,Yes,Basic,736,5
+CUST0154,41,Male,Delhi,Referral,Weight Loss,75677,11.0,0.0,No,No,No,,0,1
+CUST0155,29,Male,Hyderabad,Facebook,Stress Relief,122154,13.0,0.0,Yes,No,Yes,Premium,2042,3
+CUST0156,19,Female,Delhi,Instagram,Muscle Gain,69841,1.0,0.0,Yes,Yes,Yes,Premium,2108,3
+CUST0157,20,Male,Chennai,Instagram,Immunity Boost,66332,17.0,7.0,No,No,No,,0,2
+CUST0158,54,Female,Mumbai,Instagram,General Wellness,112062,6.0,2.0,Yes,Yes,Yes,Standard,1285,5
+CUST0159,34,Other,Chennai,Google Ad,Stress Relief,139863,4.0,5.0,No,Yes,Yes,Standard,1212,3
+CUST0160,19,Female,Hyderabad,Referral,Immunity Boost,115694,16.0,2.0,No,No,Yes,Premium,2412,3
+CUST0161,19,Male,Mumbai,Instagram,Weight Loss,45032,15.0,4.0,No,No,Yes,Premium,1935,3
+CUST0162,45,Male,Delhi,Google Ad,Weight Loss,57846,15.0,6.0,Yes,No,No,,0,4
+CUST0163,40,Female,Pune,Instagram,Weight Loss,79474,6.0,1.0,Yes,Yes,Yes,Premium,1955,4
+CUST0164,54,Female,Kolkata,Facebook,Weight Loss,64936,15.0,5.0,No,No,No,,0,4
+CUST0165,49,Male,Bangalore,Instagram,General Wellness,49794,14.0,5.0,No,No,No,,0,3
+CUST0166,50,Female,Bangalore,Instagram,Stress Relief,81588,11.0,2.0,No,No,Yes,Basic,742,3
+CUST0167,18,Male,Kolkata,Instagram,Muscle Gain,90984,,5.0,Yes,No,Yes,Standard,1031,3
+CUST0168,36,Male,Bangalore,Google Ad,General Wellness,70331,9.0,9.0,Yes,No,No,,0,3
+CUST0169,19,Male,Mumbai,Facebook,General Wellness,114397,16.0,9.0,No,No,Yes,Basic,640,5
+CUST0170,43,Male,Kolkata,Google Ad,Muscle Gain,48141,5.0,4.0,No,No,Yes,Premium,1995,4
+CUST0171,49,Other,Delhi,Instagram,Muscle Gain,29074,10.0,1.0,No,No,No,,0,4
+CUST0172,23,Female,Bangalore,Facebook,Weight Loss,26406,18.0,8.0,Yes,No,No,,0,1
+CUST0173,49,Male,Mumbai,Facebook,General Wellness,117359,3.0,7.0,No,Yes,No,,0,2
+CUST0174,21,Female,Mumbai,Instagram,Immunity Boost,143279,13.0,2.0,No,No,No,,0,3
+CUST0175,28,Female,Delhi,Facebook,Muscle Gain,43291,11.0,7.0,No,Yes,No,,0,2
+CUST0176,34,Female,Chennai,YouTube,Muscle Gain,61568,17.0,8.0,Yes,Yes,Yes,Premium,1743,4
+CUST0177,55,Male,Delhi,Instagram,Stress Relief,117539,13.0,2.0,Yes,No,Yes,Standard,1124,3
+CUST0178,41,Male,Delhi,Facebook,Immunity Boost,66851,6.0,2.0,No,No,No,,0,2
+CUST0179,22,Male,Mumbai,Facebook,Immunity Boost,119942,17.0,1.0,Yes,No,Yes,Basic,645,5
+CUST0180,51,Male,Bangalore,Google Ad,Muscle Gain,74823,13.0,,No,Yes,No,,0,2
+CUST0181,23,Male,Ahmedabad,Instagram,Weight Loss,43312,19.0,9.0,No,No,No,,0,3
+CUST0182,39,Female,Bangalore,Instagram,Stress Relief,63108,19.0,0.0,Yes,Yes,No,,0,2
+CUST0183,28,Male,Bangalore,YouTube,Immunity Boost,86918,10.0,7.0,No,No,No,,0,1
+CUST0184,33,Male,Pune,Organic Search,Muscle Gain,54171,3.0,6.0,Yes,No,Yes,Basic,638,3
+CUST0185,50,Male,Bangalore,Referral,Immunity Boost,61779,14.0,6.0,No,No,No,,0,2
+CUST0186,26,Male,Mumbai,Google Ad,Stress Relief,88828,19.0,2.0,No,No,No,,0,3
+CUST0187,23,Male,Delhi,Referral,Stress Relief,127315,5.0,0.0,Yes,No,No,,0,3
+CUST0188,33,Male,Delhi,Referral,General Wellness,118723,5.0,3.0,Yes,No,Yes,Standard,1062,4
+CUST0189,46,Male,Delhi,Google Ad,Muscle Gain,32411,17.0,8.0,Yes,Yes,Yes,Premium,1581,3
+CUST0190,20,Male,Bangalore,Instagram,Stress Relief,122821,10.0,4.0,Yes,Yes,Yes,Basic,576,4
+CUST0191,37,Male,Chennai,Facebook,General Wellness,137990,5.0,0.0,No,No,No,,0,3
+CUST0192,53,Female,Delhi,Google Ad,General Wellness,77009,4.0,4.0,No,No,No,,0,4
+CUST0193,36,Male,Bangalore,Facebook,Immunity Boost,35422,6.0,7.0,Yes,Yes,Yes,Basic,695,4
+CUST0194,43,Male,Hyderabad,Instagram,Immunity Boost,62468,4.0,7.0,Yes,No,No,,0,4
+CUST0195,20,Male,Delhi,Instagram,General Wellness,52371,7.0,4.0,Yes,Yes,Yes,Premium,1655,4
+CUST0196,36,Female,Pune,Instagram,Immunity Boost,77022,7.0,8.0,No,No,No,,0,1
+CUST0197,37,Male,Bangalore,Google Ad,Stress Relief,91229,18.0,0.0,Yes,No,No,,0,1
+CUST0198,49,Female,Delhi,YouTube,Weight Loss,119071,3.0,3.0,No,No,Yes,Premium,1718,4
+CUST0199,24,Female,Hyderabad,Instagram,Stress Relief,71196,1.0,2.0,No,No,No,,0,3
+CUST0200,50,Male,Bangalore,YouTube,General Wellness,100354,4.0,1.0,No,Yes,No,,0,3
+CUST0201,35,Female,Bangalore,Google Ad,General Wellness,116774,6.0,7.0,Yes,Yes,No,,0,1
+CUST0202,18,Female,Bangalore,Facebook,Stress Relief,116410,9.0,6.0,No,No,No,,0,1
+CUST0203,28,Male,Bangalore,Instagram,Immunity Boost,46715,14.0,8.0,Yes,No,No,,0,2
+CUST0204,45,Male,Chennai,Facebook,Immunity Boost,47605,12.0,1.0,Yes,Yes,Yes,Basic,711,5
+CUST0205,42,Female,Mumbai,Facebook,General Wellness,119853,4.0,3.0,No,No,No,,0,1
+CUST0206,40,Female,Delhi,Instagram,Muscle Gain,51174,12.0,5.0,No,Yes,Yes,Standard,1068,5
+CUST0207,48,Other,Mumbai,Instagram,Immunity Boost,29956,10.0,2.0,Yes,No,Yes,Premium,1976,4
+CUST0208,47,Male,Chennai,YouTube,Stress Relief,124444,7.0,7.0,Yes,No,Yes,Standard,930,5
+CUST0209,52,Female,Delhi,Organic Search,Immunity Boost,96373,3.0,2.0,Yes,Yes,Yes,Basic,714,3
+CUST0210,24,Male,Pune,Instagram,Stress Relief,89252,14.0,1.0,Yes,Yes,No,,0,2
+CUST0211,33,Female,Bangalore,Facebook,General Wellness,81949,10.0,,Yes,No,Yes,Standard,1293,4
+CUST0212,43,Female,Chennai,YouTube,Immunity Boost,82646,16.0,5.0,Yes,No,No,,0,4
+CUST0213,19,Male,Ahmedabad,YouTube,Stress Relief,90017,16.0,1.0,No,No,No,,0,3
+CUST0214,18,Male,Pune,Organic Search,General Wellness,83037,10.0,7.0,No,No,No,,0,2
+CUST0215,29,Male,Pune,Facebook,Muscle Gain,109818,13.0,0.0,No,No,No,,0,4
+CUST0216,22,Male,Delhi,Google Ad,Stress Relief,26548,6.0,6.0,No,No,No,,0,4
+CUST0217,54,Male,Bangalore,Google Ad,Muscle Gain,136981,12.0,1.0,Yes,No,No,,0,1
+CUST0218,49,Female,Delhi,Google Ad,Muscle Gain,123141,9.0,9.0,No,Yes,No,,0,4
+CUST0219,26,Female,Mumbai,Facebook,Weight Loss,93294,13.0,5.0,No,Yes,Yes,Premium,2467,4
+CUST0220,52,Female,Bangalore,Facebook,Immunity Boost,129204,4.0,1.0,No,Yes,Yes,Premium,1519,4
+CUST0221,36,Female,Bangalore,Instagram,Stress Relief,43177,11.0,1.0,No,No,No,,0,3
+CUST0222,33,Female,Delhi,YouTube,Muscle Gain,44022,18.0,9.0,No,Yes,No,,0,3
+CUST0223,20,Female,Bangalore,Facebook,Weight Loss,126297,11.0,7.0,No,No,No,,0,1
+CUST0224,37,Female,Pune,Referral,General Wellness,140695,4.0,1.0,Yes,No,No,,0,2
+CUST0225,41,Male,Bangalore,Google Ad,Stress Relief,25542,18.0,6.0,No,No,Yes,Premium,1888,4
+CUST0226,50,Male,Chennai,Google Ad,Muscle Gain,111012,1.0,2.0,No,Yes,No,,0,4
+CUST0227,41,Male,Chennai,Instagram,Immunity Boost,116320,7.0,7.0,No,Yes,No,,0,4
+CUST0228,28,Male,Ahmedabad,Instagram,Weight Loss,80428,6.0,6.0,No,Yes,No,,0,3
+CUST0229,25,Male,Hyderabad,Instagram,Muscle Gain,42740,15.0,7.0,Yes,Yes,Yes,Standard,902,5
+CUST0230,53,Male,Chennai,Instagram,Immunity Boost,79353,18.0,6.0,Yes,Yes,No,,0,4
+CUST0231,55,Female,Ahmedabad,Google Ad,Muscle Gain,110353,11.0,5.0,No,No,Yes,Standard,1051,5
+CUST0232,37,Female,Kolkata,Google Ad,Stress Relief,133132,15.0,6.0,No,No,Yes,Standard,1113,3
+CUST0233,52,Male,Mumbai,Instagram,Stress Relief,76532,16.0,4.0,No,No,No,,0,4
+CUST0234,42,Male,Delhi,Facebook,Stress Relief,36052,7.0,6.0,Yes,No,No,,0,1
+CUST0235,52,Male,Delhi,Instagram,Weight Loss,120689,10.0,0.0,Yes,Yes,Yes,Premium,2264,4
+CUST0236,42,Female,Mumbai,YouTube,Stress Relief,67076,12.0,0.0,No,No,Yes,Premium,2058,4
+CUST0237,46,Male,Hyderabad,Organic Search,Immunity Boost,73420,14.0,8.0,No,No,No,,0,3
+CUST0238,35,Female,Chennai,Instagram,Muscle Gain,20671,5.0,4.0,No,Yes,Yes,Premium,2418,3
+CUST0239,35,Male,Pune,Google Ad,General Wellness,20163,18.0,4.0,No,No,No,,0,4
+CUST0240,19,Female,Mumbai,Instagram,Immunity Boost,61424,5.0,2.0,No,Yes,No,,0,1
+CUST0241,52,Other,Pune,Referral,Immunity Boost,129538,3.0,4.0,Yes,No,Yes,Basic,748,5
+CUST0242,33,Male,Hyderabad,Referral,Stress Relief,73744,5.0,2.0,No,No,No,,0,4
+CUST0243,53,Female,Hyderabad,Instagram,Weight Loss,90331,17.0,8.0,Yes,Yes,Yes,Basic,638,4
+CUST0244,50,Female,Kolkata,Referral,Muscle Gain,30634,19.0,8.0,Yes,No,No,,0,1
+CUST0245,21,Female,Hyderabad,Instagram,Weight Loss,24798,19.0,5.0,No,No,No,,0,2
+CUST0246,50,Male,Delhi,Instagram,Muscle Gain,42420,12.0,0.0,No,No,No,,0,3
+CUST0247,31,Female,Pune,Referral,Muscle Gain,137043,9.0,6.0,Yes,Yes,Yes,Standard,1147,5
+CUST0248,38,Female,Delhi,Google Ad,Weight Loss,140575,1.0,6.0,No,No,No,,0,4
+CUST0249,37,Female,Mumbai,Referral,Immunity Boost,147158,18.0,9.0,Yes,Yes,Yes,Basic,698,5
+CUST0250,25,Female,Pune,Google Ad,Muscle Gain,49300,4.0,9.0,Yes,Yes,Yes,Standard,1241,4
+CUST0251,24,Female,Delhi,Organic Search,Weight Loss,109881,10.0,3.0,Yes,Yes,Yes,Premium,2316,3
+CUST0252,20,Other,Chennai,Instagram,Muscle Gain,30749,7.0,7.0,Yes,No,No,,0,2
+CUST0253,34,Female,Delhi,Google Ad,General Wellness,124131,1.0,5.0,No,No,Yes,Standard,1269,4
+CUST0254,50,Female,Pune,Referral,Immunity Boost,45121,17.0,3.0,Yes,No,No,,0,2
+CUST0255,29,Female,Mumbai,Google Ad,Stress Relief,148563,2.0,3.0,No,No,No,,0,3
+CUST0256,39,Male,Ahmedabad,Organic Search,Muscle Gain,57487,,1.0,No,Yes,No,,0,4
+CUST0257,39,Female,Chennai,Facebook,General Wellness,113947,,1.0,Yes,Yes,Yes,Basic,738,5
+CUST0258,47,Female,Mumbai,Referral,Stress Relief,53361,7.0,3.0,No,Yes,Yes,Basic,772,4
+CUST0259,55,Male,Bangalore,Facebook,Stress Relief,41223,17.0,4.0,Yes,Yes,Yes,Basic,700,3
+CUST0260,55,Female,Ahmedabad,Organic Search,Muscle Gain,92930,17.0,7.0,No,Yes,No,,0,1
+CUST0261,25,Male,Bangalore,YouTube,Weight Loss,34056,2.0,5.0,Yes,Yes,No,,0,2
+CUST0262,44,Female,Mumbai,Facebook,Muscle Gain,48380,6.0,3.0,Yes,Yes,No,,0,2
+CUST0263,44,Female,Bangalore,Facebook,General Wellness,46035,14.0,6.0,Yes,Yes,Yes,Premium,2076,4
+CUST0264,51,Female,Bangalore,Instagram,Stress Relief,50620,6.0,7.0,Yes,Yes,Yes,Premium,1526,5
+CUST0265,38,Male,Chennai,Instagram,Muscle Gain,39877,2.0,1.0,Yes,Yes,No,,0,1
+CUST0266,47,Female,Hyderabad,Referral,Weight Loss,145481,1.0,,No,No,No,,0,4
+CUST0267,50,Female,Delhi,Instagram,Muscle Gain,75316,10.0,1.0,No,No,No,,0,1
+CUST0268,45,Male,Mumbai,Google Ad,Immunity Boost,84041,5.0,1.0,No,No,No,,0,2
+CUST0269,50,Male,Hyderabad,Instagram,Weight Loss,128940,2.0,7.0,No,Yes,No,,0,1
+CUST0270,22,Female,Bangalore,Google Ad,General Wellness,137360,16.0,1.0,Yes,Yes,Yes,Basic,718,4
+CUST0271,36,Male,Mumbai,Facebook,Stress Relief,73352,2.0,8.0,Yes,No,No,,0,1
+CUST0272,21,Male,Kolkata,YouTube,Muscle Gain,50911,10.0,0.0,Yes,Yes,Yes,Basic,735,5
+CUST0273,52,Female,Hyderabad,Instagram,Weight Loss,52784,2.0,8.0,Yes,Yes,No,,0,2
+CUST0274,34,Male,Hyderabad,Google Ad,Immunity Boost,23191,16.0,0.0,No,Yes,No,,0,4
+CUST0275,45,Female,Pune,YouTube,Weight Loss,53160,,9.0,No,Yes,Yes,Basic,524,5
+CUST0276,47,Male,Bangalore,Instagram,Immunity Boost,110536,19.0,9.0,Yes,Yes,Yes,Standard,1093,4
+CUST0277,46,Female,Chennai,Facebook,General Wellness,124576,7.0,1.0,Yes,Yes,Yes,Standard,1007,5
+CUST0278,23,Male,Bangalore,Google Ad,Stress Relief,84641,12.0,5.0,No,No,No,,0,3
+CUST0279,52,Female,Mumbai,Google Ad,General Wellness,69723,15.0,5.0,No,Yes,Yes,Standard,1066,4
+CUST0280,54,Male,Delhi,Organic Search,Muscle Gain,23631,8.0,0.0,Yes,Yes,No,,0,4
+CUST0281,41,Female,Bangalore,Instagram,Weight Loss,26172,6.0,6.0,No,No,No,,0,4
+CUST0282,46,Male,Chennai,Referral,Immunity Boost,62080,10.0,,No,Yes,Yes,Standard,1288,3
+CUST0283,48,Female,Mumbai,Facebook,Immunity Boost,109097,3.0,1.0,Yes,Yes,Yes,Standard,1041,4
+CUST0284,52,Female,Mumbai,Instagram,Weight Loss,110353,19.0,7.0,Yes,No,Yes,Standard,1028,5
+CUST0285,50,Other,Delhi,Referral,Weight Loss,40281,17.0,8.0,No,Yes,No,,0,2
+CUST0286,38,Female,Delhi,Organic Search,Muscle Gain,48671,7.0,5.0,No,Yes,No,,0,4
+CUST0287,49,Male,Chennai,Instagram,General Wellness,142811,4.0,4.0,No,Yes,No,,0,2
+CUST0288,40,Female,Delhi,YouTube,Immunity Boost,71431,14.0,8.0,Yes,Yes,Yes,Basic,739,5
+CUST0289,50,Male,Hyderabad,Referral,Muscle Gain,110900,15.0,8.0,Yes,No,Yes,Basic,775,5
+CUST0290,20,Male,Bangalore,Referral,General Wellness,142139,8.0,0.0,No,No,Yes,Basic,678,5
+CUST0291,35,Male,Bangalore,Referral,Muscle Gain,127210,15.0,2.0,No,Yes,Yes,Basic,534,3
+CUST0292,42,Female,Pune,Instagram,Immunity Boost,147734,14.0,8.0,Yes,No,No,,0,1
+CUST0293,48,Female,Delhi,YouTube,Weight Loss,112961,9.0,1.0,No,No,No,,0,3
+CUST0294,20,Male,Chennai,YouTube,Weight Loss,135463,8.0,3.0,No,Yes,Yes,Premium,1540,4
+CUST0295,41,Female,Bangalore,Referral,General Wellness,48602,17.0,3.0,No,No,No,,0,3
+CUST0296,49,Male,Delhi,Facebook,Stress Relief,108789,2.0,1.0,No,Yes,No,,0,3
+CUST0297,39,Male,Kolkata,Referral,General Wellness,71399,3.0,2.0,No,Yes,No,,0,1
+CUST0298,40,Male,Mumbai,Google Ad,Stress Relief,43472,8.0,2.0,Yes,Yes,Yes,Basic,625,4
+CUST0299,19,Male,Mumbai,Referral,Muscle Gain,69230,12.0,0.0,No,Yes,Yes,Basic,509,5
+CUST0300,44,Female,Chennai,Referral,Muscle Gain,93616,1.0,5.0,Yes,Yes,No,,0,3
+CUST0301,19,Female,Mumbai,Referral,Immunity Boost,27099,10.0,7.0,No,No,No,,0,4
+CUST0302,43,Female,Pune,Facebook,Stress Relief,138614,3.0,2.0,Yes,Yes,Yes,Premium,1655,3
+CUST0303,34,Male,Bangalore,Google Ad,Immunity Boost,45431,6.0,4.0,No,Yes,No,,0,4
+CUST0304,50,Male,Kolkata,Instagram,Weight Loss,76492,7.0,0.0,Yes,Yes,Yes,Basic,563,5
+CUST0305,26,Male,Chennai,Instagram,Stress Relief,116722,18.0,9.0,Yes,No,Yes,Standard,1241,4
+CUST0306,46,Female,Hyderabad,Google Ad,General Wellness,67684,,,Yes,No,Yes,Basic,787,4
+CUST0307,43,Male,Kolkata,Facebook,Weight Loss,50111,19.0,9.0,Yes,No,Yes,Basic,737,4
+CUST0308,52,Female,Delhi,Referral,Weight Loss,125387,5.0,0.0,No,No,No,,0,4
+CUST0309,42,Other,Kolkata,Referral,General Wellness,83936,19.0,8.0,No,No,No,,0,4
+CUST0310,41,Female,Mumbai,Google Ad,Weight Loss,42614,11.0,7.0,No,Yes,No,,0,3
+CUST0311,30,Female,Bangalore,Referral,Stress Relief,112260,12.0,6.0,Yes,No,No,,0,2
+CUST0312,24,Male,Delhi,Google Ad,Immunity Boost,61991,10.0,9.0,Yes,No,Yes,Premium,1761,5
+CUST0313,53,Female,Bangalore,Google Ad,Weight Loss,90476,8.0,6.0,Yes,No,Yes,Standard,984,3
+CUST0314,37,Female,Mumbai,Facebook,Stress Relief,137959,9.0,4.0,Yes,No,Yes,Premium,2120,5
+CUST0315,18,Female,Pune,YouTube,Muscle Gain,80920,4.0,4.0,No,Yes,No,,0,4
+CUST0316,25,Male,Pune,Google Ad,Stress Relief,114294,5.0,4.0,Yes,Yes,No,,0,2
+CUST0317,33,Male,Kolkata,Instagram,Immunity Boost,83530,8.0,0.0,Yes,Yes,Yes,Premium,2234,4
+CUST0318,31,Male,Mumbai,Instagram,Stress Relief,56224,9.0,7.0,Yes,No,No,,0,1
+CUST0319,29,Female,Hyderabad,Instagram,General Wellness,27788,15.0,0.0,Yes,Yes,Yes,Basic,582,4
+CUST0320,40,Female,Bangalore,Referral,Immunity Boost,48082,15.0,3.0,No,Yes,No,,0,4
+CUST0321,32,Female,Delhi,Google Ad,Muscle Gain,143287,16.0,8.0,No,No,No,,0,4
+CUST0322,45,Male,Delhi,Google Ad,General Wellness,109570,14.0,8.0,Yes,Yes,No,,0,4
+CUST0323,51,Female,Delhi,Google Ad,Stress Relief,121015,8.0,4.0,Yes,No,No,,0,2
+CUST0324,19,Male,Hyderabad,Instagram,Immunity Boost,96816,18.0,3.0,Yes,Yes,No,,0,4
+CUST0325,49,Male,Bangalore,Google Ad,Muscle Gain,103588,10.0,2.0,Yes,Yes,Yes,Standard,954,3
+CUST0326,40,Male,Bangalore,Instagram,General Wellness,36531,6.0,2.0,Yes,Yes,No,,0,2
+CUST0327,39,Female,Mumbai,Google Ad,Muscle Gain,108340,12.0,4.0,No,No,No,,0,3
+CUST0328,42,Male,Mumbai,Instagram,Stress Relief,114439,2.0,9.0,No,Yes,No,,0,1
+CUST0329,39,Female,Mumbai,Facebook,Muscle Gain,64857,7.0,0.0,No,Yes,No,,0,4
+CUST0330,39,Female,Ahmedabad,Instagram,Weight Loss,30142,16.0,4.0,Yes,No,No,,0,1
+CUST0331,23,Male,Mumbai,Organic Search,General Wellness,135053,3.0,5.0,Yes,Yes,No,,0,4
+CUST0332,32,Female,Mumbai,Google Ad,Muscle Gain,68355,13.0,6.0,No,No,No,,0,1
+CUST0333,54,Male,Delhi,Facebook,Stress Relief,29866,3.0,8.0,No,No,No,,0,2
+CUST0334,50,Male,Chennai,Referral,Stress Relief,90067,18.0,2.0,No,Yes,Yes,Premium,1525,4
+CUST0335,25,Male,Ahmedabad,Facebook,Muscle Gain,130990,11.0,1.0,Yes,No,No,,0,2
+CUST0336,22,Male,Chennai,Facebook,Stress Relief,123634,8.0,2.0,No,Yes,No,,0,1
+CUST0337,21,Female,Hyderabad,Google Ad,Immunity Boost,123814,6.0,8.0,Yes,No,Yes,Standard,1193,4
+CUST0338,23,Male,Bangalore,Google Ad,Immunity Boost,145426,1.0,6.0,No,Yes,No,,0,3
+CUST0339,49,Female,Mumbai,Google Ad,Immunity Boost,84027,1.0,8.0,No,No,No,,0,3
+CUST0340,47,Female,Kolkata,Referral,Weight Loss,77906,8.0,1.0,No,Yes,Yes,Premium,2428,5
+CUST0341,52,Female,Chennai,Instagram,Muscle Gain,48138,5.0,4.0,Yes,No,No,,0,4
+CUST0342,33,Female,Hyderabad,Google Ad,Weight Loss,112601,16.0,3.0,No,Yes,Yes,Standard,1102,5
+CUST0343,30,Female,Chennai,Referral,Stress Relief,49956,11.0,1.0,Yes,Yes,Yes,Premium,1702,3
+CUST0344,47,Male,Chennai,Referral,Weight Loss,127268,5.0,8.0,Yes,Yes,Yes,Basic,623,4
+CUST0345,36,Male,Hyderabad,Facebook,Stress Relief,124797,4.0,8.0,Yes,Yes,Yes,Basic,653,5
+CUST0346,34,Female,Ahmedabad,Referral,Stress Relief,144917,6.0,5.0,No,No,No,,0,4
+CUST0347,36,Female,Kolkata,Organic Search,General Wellness,146303,14.0,5.0,Yes,Yes,No,,0,3
+CUST0348,45,Male,Hyderabad,Instagram,Immunity Boost,96295,19.0,7.0,Yes,No,Yes,Premium,2113,5
+CUST0349,43,Female,Hyderabad,Google Ad,Stress Relief,25439,9.0,5.0,No,No,No,,0,4
+CUST0350,54,Male,Mumbai,Google Ad,General Wellness,67241,12.0,0.0,Yes,No,Yes,Basic,788,5
+CUST0009,41,Male,Mumbai,Facebook,Muscle Gain,117912,15.0,7.0,Yes,No,Yes,Standard,918,4
+CUST0153,49,Male,Delhi,Instagram,Immunity Boost,139425,15.0,0.0,No,Yes,Yes,Basic,736,5
+CUST0120,54,Female,Hyderabad,Google Ad,Weight Loss,36920,7.0,0.0,Yes,Yes,Yes,Standard,1211,4
+CUST0167,18,Male,Kolkata,Instagram,Muscle Gain,90984,,5.0,Yes,No,Yes,Standard,1031,3
+CUST0172,23,Female,Bangalore,Facebook,Weight Loss,26406,18.0,8.0,Yes,No,No,,0,1
